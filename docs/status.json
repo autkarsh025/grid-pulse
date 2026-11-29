@@ -1,10 +1,10 @@
 {
- "built_at": "2026-11-29 14:45 UTC",
+ "built_at": "2026-11-29 21:11 UTC",
  "rows": 595120,
  "first": "2025-11-23",
  "last": "2026-11-28",
- "runs_ok": 34,
- "runs_all": 36,
+ "runs_ok": 35,
+ "runs_all": 37,
  "grids": 7,
  "ciso_battery_share_30d": 24.2,
  "charts": {
