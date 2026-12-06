@@ -1,16 +1,16 @@
 {
-  "rows_sql": 2636,
-  "rows_spark": 2636,
+  "rows_sql": 2643,
+  "rows_spark": 2643,
   "missing_on_one_side": 0,
   "value_mismatches": 0,
   "ok": true,
   "rows_exported": {
-    "hourly_demand": 63336,
-    "hourly_generation": 541408
+    "hourly_demand": 63504,
+    "hourly_generation": 542848
   },
-  "export_seconds": 9.5,
-  "spark_seconds": 2.4,
+  "export_seconds": 9.8,
+  "spark_seconds": 2.3,
   "partition_filters": "+- FileScan parquet [period_utc#74,fuel_type#75,generation_mwh#76,updated_at#77,region_code#78,month#79] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/runner/work/grid-pulse/grid-pulse/data/lake/hourly_generation], PartitionFilters: [isnotnull(regio",
   "spark_version": "4.0.5",
-  "checked_at": "2026-12-05 21:10 UTC"
+  "checked_at": "2026-12-06 14:45 UTC"
 }
