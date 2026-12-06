@@ -8,9 +8,9 @@
     "hourly_demand": 63504,
     "hourly_generation": 542848
   },
-  "export_seconds": 9.8,
-  "spark_seconds": 2.3,
+  "export_seconds": 9.7,
+  "spark_seconds": 2.4,
   "partition_filters": "+- FileScan parquet [period_utc#74,fuel_type#75,generation_mwh#76,updated_at#77,region_code#78,month#79] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/runner/work/grid-pulse/grid-pulse/data/lake/hourly_generation], PartitionFilters: [isnotnull(regio",
   "spark_version": "4.0.5",
-  "checked_at": "2026-12-06 14:45 UTC"
+  "checked_at": "2026-12-06 21:12 UTC"
 }
